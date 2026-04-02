@@ -1,0 +1,33 @@
+name: Feature request
+description: Предложить новую возможность
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за идею. Опишите её максимально предметно.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую проблему вы хотите решить?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Предлагаемое решение
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы (если рассматривали)
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Примеры/референсы

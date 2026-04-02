@@ -1,0 +1,58 @@
+name: Bug report
+description: Сообщить о баге в model-debugger
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за отчёт. Пожалуйста, заполните поля ниже.
+
+  - type: input
+    id: version
+    attributes:
+      label: Версия Python
+      placeholder: "Например: 3.13.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Команда запуска
+      description: Вставьте полную CLI-команду
+      placeholder: "python -m model_debugger ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое поведение
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактическое поведение / ошибка
+      placeholder: "traceback, текст ошибки, скриншот"
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: sample
+    attributes:
+      label: Минимальный пример входных данных
+      description: Без персональных или чувствительных данных
